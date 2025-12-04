@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<features name="openmms-plugins-prometheusplugin-features" xmlns="http://karaf.apache.org/xmlns/features/v1.4.0">
+<features name="openmms-plugins-prometheus-features" xmlns="http://karaf.apache.org/xmlns/features/v1.4.0">
 
-    <feature name="opennms-plugins-prometheusplugin" description="OpenNMS :: Plugins :: Prometheus Alert Manager Plugin" version="${project.version}">
+    <feature name="opennms-plugins-prometheus" description="OpenNMS :: Plugins :: Prometheus Alert Manager Plugin" version="${project.version}">
         <feature dependency="true">aries-blueprint</feature>
         <feature dependency="true">shell</feature>
         <feature version="${opennms.api.version}" dependency="true">opennms-integration-api</feature>
@@ -10,7 +10,7 @@
         <bundle dependency="true">mvn:org.apache.commons/commons-jexl3/${jexl.version}</bundle>
         <bundle dependency="true">mvn:io.dropwizard.metrics/metrics-core/${metrics.version}</bundle>
         <bundle dependency="true">mvn:javax.ws.rs/javax.ws.rs-api/2.1.1</bundle>
-        <bundle>mvn:it.arsinfo.opennms.plugins/prometheusplugin-plugin/${project.version}</bundle>
+        <bundle>mvn:it.arsinfo.opennms.plugins/prometheus-plugin/${project.version}</bundle>
     </feature>
 
     <feature name="okhttp" description="okhttp" version="${okhttp.version}">
